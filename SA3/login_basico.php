@@ -8,7 +8,7 @@
         echo "Error: los campos son obligatorios";
     }
     // FILTER_VALIDATE_EMAIL es una constante predefinida de PHP que se utiliza
-    // junto cno la función filter_var() para comprobar si una cadena tiene un formato
+    // junto con la función filter_var() para comprobar si una cadena tiene un formato
     // válido de correo electrónico.
 
     elseif (!filter_var($_POST["correo"], FILTER_VALIDATE_EMAIL)){

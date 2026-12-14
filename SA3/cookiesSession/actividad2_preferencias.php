@@ -56,5 +56,31 @@
         <input type="submit" value="Guardar preferencias">
     </form>
     <hr>
+
+    <!--- MOSTRAR LAS COOKIES --->
+    <h2><?php echo $m["preferencias"]; ?></h2>
+
+    <table>
+        <tr>
+            <th>Cookies</th>
+            <th>Valor</th>
+        </tr>
+        <tr>
+            <td>Color</td>
+            <td><?php echo htmlspecialchars($color); ?></td>
+        </tr>
+        <tr>
+            <td>Idioma</td>
+            <td><?php echo htmlspecialchars($idioma); ?></td>
+        </tr>
+    </table>
+
+    <br>
+    <!--- BORRAR LAS COOKIES --->
+    <form action="actividad2_preferencias.php" method="POST">
+        <button type="submit" name="borrar">
+            <?php echo $m["borrar"]; ?>
+        </button>
+    </form>
 </body>
 </html>

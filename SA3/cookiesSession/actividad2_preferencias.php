@@ -39,7 +39,7 @@
                     </option>
                     <option value="azul">
                         <?php if ($color == "azul") echo "selected";?>
-                        azul
+                        Azul
                     </option>
                     <option value="amarillo">
                         <?php if ($color == "amarillo") echo "selected";?>
@@ -69,6 +69,39 @@
                         Guardar preferencias
                     </button>
             </form>
+
+            <hr>
+
+            <!-- Mostrar las cookies -->
+            <h2><?php echo $m["preferencias"]; ?></h2>
+
+            <table>
+                <tr>
+                    <th>Cookie</th>
+                    <th>Valor</th>
+                </tr>
+                <tr>
+                    <td>color</td>
+                    <td><?php echo htmlspecialchars($color);?></td>
+                </tr>
+                <tr>
+                    <td>idioma</td>
+                    <td><?php echo htmlspecialchars($idioma);?></td>
+                </tr>
+                <tr>
+                    <td>visitas</td>
+                    <td><?php echo $visitas; ?></td>
+                </tr>
+            </table>
+
+            <br>
+
+            <!-- Borrar las Cookies -->
+             <form action = "actividad2_preferencias.php" method="POST">
+                <button type="submit" name="borrar">
+                    <?php echo $m["borrar"]; ?>
+                </button>
+             </form>
         </div>        
     </body>
 </html>
